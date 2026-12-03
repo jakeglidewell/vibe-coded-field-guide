@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title description">
+  <title id="title">Field Service Watch</title>
+  <desc id="description">A close product illustration of a dark green field watch with a brass-toned case and leather strap.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dfe5dc"/>
+      <stop offset="1" stop-color="#b9c8bd"/>
+    </linearGradient>
+    <linearGradient id="strap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#372920"/>
+      <stop offset=".5" stop-color="#614331"/>
+      <stop offset="1" stop-color="#2f241e"/>
+    </linearGradient>
+    <radialGradient id="dial" cx=".42" cy=".32" r=".72">
+      <stop offset="0" stop-color="#315a4a"/>
+      <stop offset=".7" stop-color="#163d31"/>
+      <stop offset="1" stop-color="#0d2c23"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#143d31" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#background)"/>
+  <path d="M0 461C151 400 256 428 376 490c140 72 268 53 424-38v108H0Z" fill="#cdd8cd"/>
+  <g transform="translate(400 280) rotate(18)" filter="url(#shadow)">
+    <rect x="-74" y="-261" width="148" height="522" rx="52" fill="url(#strap)"/>
+    <path d="M-48-239h96M-48 239h96" stroke="#b58a4b" stroke-opacity=".38" stroke-width="3"/>
+    <path d="M-57-202h114M-57 202h114" stroke="#211914" stroke-opacity=".55" stroke-width="5"/>
+    <rect x="-42" y="-164" width="84" height="328" rx="29" fill="none" stroke="#e1bc76" stroke-opacity=".34" stroke-width="3"/>
+    <circle r="150" fill="#b58843"/>
+    <circle r="138" fill="#e8c67f"/>
+    <circle r="128" fill="#24503f"/>
+    <circle r="120" fill="url(#dial)" stroke="#0e3127" stroke-width="4"/>
+    <g fill="#f0e7cc">
+      <rect x="-5" y="-105" width="10" height="26" rx="3"/>
+      <rect x="-5" y="79" width="10" height="26" rx="3"/>
+      <rect x="-105" y="-5" width="26" height="10" rx="3"/>
+      <rect x="79" y="-5" width="26" height="10" rx="3"/>
+    </g>
+    <g fill="#c7d5c4">
+      <circle cx="-74" cy="-74" r="5"/><circle cx="74" cy="-74" r="5"/>
+      <circle cx="-74" cy="74" r="5"/><circle cx="74" cy="74" r="5"/>
+    </g>
+    <path d="M0 0V-72" stroke="#f4ead2" stroke-linecap="round" stroke-width="9"/>
+    <path d="M0 0 66 28" stroke="#e4b661" stroke-linecap="round" stroke-width="7"/>
+    <circle r="12" fill="#e8c67f" stroke="#143d31" stroke-width="5"/>
+    <circle cx="0" cy="54" r="19" fill="none" stroke="#c7d5c4" stroke-width="3"/>
+    <circle cx="0" cy="54" r="3" fill="#c7d5c4"/>
+    <rect x="142" y="-23" width="20" height="46" rx="6" fill="#b58843"/>
+    <rect x="158" y="-12" width="17" height="24" rx="5" fill="#b58843"/>
+  </g>
+  <path d="M92 98c51-36 99-43 154-28" fill="none" stroke="#f8f8f1" stroke-opacity=".65" stroke-linecap="round" stroke-width="3"/>
+</svg>
